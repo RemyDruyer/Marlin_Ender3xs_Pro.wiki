@@ -1,6 +1,8 @@
-**Topic sur le Flashage sur Ender 3** : https://www.lesimprimantes3d.fr/forum/topic/24987-firmware-marlin-complet-ender-3/
+_Topic sur le Flashage sur Ender 3_ : https://www.lesimprimantes3d.fr/forum/topic/24987-firmware-marlin-complet-ender-3/
 
-**Site officiel MarlinFW** : https://marlinfw.org/docs/configuration/configuration.html
+_Site officiel MarlinFW_ : https://marlinfw.org/docs/configuration/configuration.html
 
-**Github Marlin** : https://github.com/MarlinFirmware/Marlin
+_Github Marlin_ : https://github.com/MarlinFirmware/Marlin
+
+_Bootloader_ : https://support.th3dstudio.com/hc/downloads/unified-1-firmware/th3d-unified-1-firmware-package/
 
