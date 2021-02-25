@@ -6,3 +6,5 @@ _Github Marlin_ : https://github.com/MarlinFirmware/Marlin
 
 _Bootloader_ : https://support.th3dstudio.com/hc/downloads/unified-1-firmware/th3d-unified-1-firmware-package/
 
+_Infos BLtouch_ https://all3dp.com/2/bltouch-sensors-guide/
+
