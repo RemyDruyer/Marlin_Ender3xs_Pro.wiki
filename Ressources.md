@@ -8,3 +8,5 @@ _Bootloader_ https://support.th3dstudio.com/hc/downloads/unified-1-firmware/th3d
 
 _Infos BLtouch_ https://all3dp.com/2/bltouch-sensors-guide/
 
+_How to BLTouch_ https://www.creality3dofficial.com/collections/bl-touch/products/creality-bl-touch?variant=31930667696201
+
